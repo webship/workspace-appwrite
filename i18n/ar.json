@@ -5,7 +5,7 @@
   "`bash cmd-tools-appwrite-cli.sh": "`bash cmd-tools-appwrite-cli.sh",
   "`bash cmd-tools-testing.sh": "`bash cmd-tools-testing.sh",
   "Appwrite": "Appwrite",
-  "` runs a task of the back end's own CLI in its API container (doctor, version),": "` يشغّل مهمة من أداة سطر الأوامر الخاصة بالخادم الخلفي في حاوية واجهته البرمجية (doctor وversion)،",
+  "` runs a task of the back end's own CLI in its API container (doctor, migrate),": "` يشغّل مهمة من أداة سطر الأوامر الخاصة بالخادم الخلفي في حاوية واجهته البرمجية (doctor وmigrate)،",
   "` says what the site is; `--appwrite-cli": "` يبيّن ماهية الموقع؛ و`--appwrite-cli",
   "the compose file of its own installer turned into services of a generic DDEV project (MariaDB, Redis, ClickHouse, the workers, the console; each capped, about 2 GB in all), at https://": "ملف compose الذي يكتبه مثبّته محوّلًا إلى خدمات في مشروع DDEV عام (MariaDB وRedis وClickHouse والعمّال ولوحة التحكم؛ لكل منها حدّ ذاكرة، نحو 2 GB إجمالًا)، على https://",
   "A builder for Appwrite sites (the self-hosted edition) with the default accounts and a test project, and the back end's own CLI tool": "منشئ لمواقع Appwrite (الإصدار المستضاف ذاتيًا) مع الحسابات الافتراضية ومشروع اختبار، وأداة سطر الأوامر الخاصة بالخادم الخلفي"

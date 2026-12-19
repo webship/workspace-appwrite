@@ -159,7 +159,6 @@ at a time on a machine others use.
 ```bash
 bash cmd-tools-appwrite-cli.sh appwritesite                              # release, addresses, accounts
 bash cmd-tools-appwrite-cli.sh appwritesite --appwrite-cli doctor        # a task of the back end's own CLI in its API container
-bash cmd-tools-appwrite-cli.sh appwritesite --appwrite-cli version
 bash cmd-tools-appwrite-cli.sh appwritesite --restart                    # restart the project and wait for the site
 bash cmd-tools-appwrite-cli.sh appwritesite --logs                       # the end of the API's log
 bash cmd-tools-appwrite-cli.sh appwritesite --counts                     # what the site holds: members, projects, users, rows, files

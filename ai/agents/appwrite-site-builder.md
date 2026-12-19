@@ -55,7 +55,6 @@ account itself.
 ```bash
 bash cmd-tools-appwrite-cli.sh mysite                              # what the site is: release, addresses, accounts
 bash cmd-tools-appwrite-cli.sh mysite --appwrite-cli doctor        # a task of the back end's own CLI, in its API container
-bash cmd-tools-appwrite-cli.sh mysite --appwrite-cli version
 bash cmd-tools-appwrite-cli.sh mysite --restart                    # restart the project and wait for the site
 bash cmd-tools-appwrite-cli.sh mysite --logs                       # the end of the API's log
 bash cmd-tools-appwrite-cli.sh mysite --counts                     # what the site holds: members, projects, users, rows, files

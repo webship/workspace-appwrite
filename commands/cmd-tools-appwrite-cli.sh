@@ -3,7 +3,7 @@
 # Installed by the Appwrite plugin (plugins.sh --install appwrite); __WORKSPACE__ is the workspace it was installed into.
 #
 # The back end's own CLI tasks and the run of one Appwrite site of this workspace, in its containers: say what the site
-# is, run a task of its CLI (doctor, version, vars ...), restart it, show its log, say what it holds, remove what a
+# is, run a task of its CLI (doctor, migrate ...), restart it, show its log, say what it holds, remove what a
 # stopped test run left, add or cancel the default accounts. Nothing here runs on the host.
 
 # Bootstrap.

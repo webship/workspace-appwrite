@@ -1,6 +1,6 @@
 [
   "--install --add-users` from a sites folder (dev, test, sandboxes, demos):",
-  "` runs a task of the back end's own CLI in its API container (doctor, version),",
+  "` runs a task of the back end's own CLI in its API container (doctor, migrate),",
   "` says what the site is; `--appwrite-cli",
   "` sets up webship-js with the Appwrite step pack; `--run` runs the suite.",
   "`bash cmd-appwrite-project.sh",

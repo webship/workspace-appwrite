@@ -48,7 +48,7 @@ export function assistantContext(): string {
     '`--install` makes the console\'s first account administrator, owner of the organization Webship;',
     '`--add-users` invites the account developer (the role Developer, which may not invite), each @example.com,',
     'and makes the project Shop: its users Jane Customer and John Customer, the database Store with the table Orders and five rows, the bucket Documents with a file.',
-    '`bash cmd-tools-appwrite-cli.sh <name>` says what the site is; `--appwrite-cli <task>` runs a task of the back end\'s own CLI in its API container (doctor, version),',
+    '`bash cmd-tools-appwrite-cli.sh <name>` says what the site is; `--appwrite-cli <task>` runs a task of the back end\'s own CLI in its API container (doctor, migrate),',
     '`--restart` restarts it, `--logs` shows its log, `--counts` says what it holds, `--tidy` removes what a stopped test run left,',
     '`--add-users` and `--cancel-users` manage the default accounts.',
     '`bash cmd-tools-testing.sh <name>` sets up webship-js with the Appwrite step pack; `--run` runs the suite.',

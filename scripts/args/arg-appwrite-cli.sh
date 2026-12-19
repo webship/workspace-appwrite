@@ -5,7 +5,7 @@ parser.add_argument('PROJECT_NAME',
                     help='The Appwrite project in this workspace.')
 parser.add_argument('-c', '--appwrite-cli',
                     default="_none_",
-                    help='A task of the back end\'s own CLI and its options, run in its API container (doctor, version, vars, maintenance ...). A value that starts with a dash is joined to the flag with =. Example: --appwrite-cli doctor')
+                    help='A task of the back end\'s own CLI and its options, run in its API container (doctor, migrate, maintenance ...). A value that starts with a dash is joined to the flag with =. Example: --appwrite-cli doctor')
 parser.add_argument('--restart',
                     action='store_true',
                     default=False,
