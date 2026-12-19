@@ -1,0 +1,113 @@
+{
+  "name": "@webship.co/workspace-appwrite",
+  "version": "1.0.0",
+  "description": "Appwrite for Webship Workspace: the builder (`cmd-appwrite-project.sh`, a site of the open-source back end's self-hosted edition from its official images at the current release, the compose file of its own installer turned into services of the project, with the console's first account, the default accounts in their roles and a test project, made through the site's own API) and the CLI tool that runs the back end's own CLI tasks in its container in every sites folder, the default accounts, the Appwrite step pack wired into the testing setup, and its AI items in their folders: two agents, a skill, a command and two prompts.",
+  "main": "dist/src/index.js",
+  "types": "dist/src/index.d.ts",
+  "license": "ISC",
+  "funding": {
+    "type": "individual",
+    "url": "https://webship.co/sponsor"
+  },
+  "engines": {
+    "node": ">=24"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/webship/workspace-appwrite.git"
+  },
+  "files": [
+    "dist/src",
+    "ai",
+    "commands",
+    "features",
+    "scripts",
+    "testing",
+    "README.md",
+    "i18n"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "prepare": "npm run build",
+    "test": "npm run build && node --test dist/tests/*.test.js",
+    "lint": "tsc -p tsconfig.json --noEmit",
+    "i18n": "node ${WORKSPACE_APP:-node_modules/@webship.co/workspace/core/workspace-app}/i18n-extract.mts --dir ."
+  },
+  "workspacePlugin": {
+    "name": "appwrite",
+    "label": "Appwrite",
+    "summary": "A builder for Appwrite sites (the self-hosted edition) with the default accounts and a test project, and the back end's own CLI tool",
+    "needs": [
+      [
+        "dev",
+        "test",
+        "sandboxes",
+        "demos"
+      ],
+      "ai-agents",
+      "ai-skills",
+      "ai-commands",
+      "ai-prompts"
+    ],
+    "commands": {
+      "types": [
+        "sites"
+      ],
+      "workspaces": [
+        "dev",
+        "test",
+        "sandboxes",
+        "demos"
+      ],
+      "files": [
+        "commands/cmd-appwrite-project.sh",
+        "commands/cmd-tools-appwrite-cli.sh"
+      ]
+    },
+    "scripts": {
+      "functions": [
+        "scripts/functions/fun-appwrite.sh"
+      ],
+      "args": [
+        "scripts/args/arg-appwrite.sh",
+        "scripts/args/arg-appwrite-cli.sh"
+      ],
+      "machine": [
+        "scripts/app/appwrite-site.py",
+        "scripts/app/appwrite-compose.py",
+        "scripts/app/nginx-site.conf",
+        "testing/site.feature"
+      ]
+    },
+    "ai": {
+      "agents": [
+        "ai/agents/appwrite-site-builder.md",
+        "ai/agents/appwrite-tester.md"
+      ],
+      "skills": [
+        "ai/skills/appwrite-scenarios"
+      ],
+      "commands": [
+        "ai/commands/appwrite-test.md"
+      ],
+      "prompts": [
+        "ai/prompts/appwrite-build-and-test.md",
+        "ai/prompts/appwrite-scenarios-for-an-area.md"
+      ]
+    },
+    "features": [
+      "features/appwrite.feature"
+    ],
+    "translations": {
+      "ar": "i18n/ar.json"
+    }
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "@webship.co/workspace-plugin-api": "^1.0.16",
+    "typescript": "^5.9.0"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
